@@ -66,6 +66,8 @@ int main(void) {
    return 0;
 }
 ```
+This program that I slightly modified comes from this excellent site 
+https://ccrma.stanford.edu/~craig/articles/linuxmidi/output/section1.html
 
 Notice that path is /dev/midi1
 
