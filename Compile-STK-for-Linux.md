@@ -11,16 +11,10 @@ https://minibianpi.wordpress.com/how-to/resize-sd/
 Installing essentials :
 ```
 root@minibian:~# apt-get update
-
 root@minibian:~# apt-get install build-essential git alsa-utils autoconf libasound2 libasound2-dev
-
 root@minibian:~# git clone https://github.com/thestk/stk.git
-
 root@minibian:~# cd stk/
-
 root@minibian:~/stk# autoconf
-
 root@minibian:~/stk# ./configure
-
 root@minibian:~/stk# ./make
 ```
