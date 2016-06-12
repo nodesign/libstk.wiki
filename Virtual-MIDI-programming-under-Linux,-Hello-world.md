@@ -8,13 +8,11 @@ Here is shortcut to go straight to the midi programming hello world
 
 Create virtual midi device under Linux :
 
-`modprobe snd-virmidi snd_index=1`
+```modprobe snd-virmidi snd_index=1```
 
-Here /dev/midi1 was created
+Here /dev/midi1 was created. After that test if interface is present using tools provided by stk :
 
-After that test if interface is present using tools provided by stk :
-
-`root@minibian:~/stk/projects/examples# ./midiprobe`
+```root@minibian:~/stk/projects/examples# ./midiprobe```
 Here is what I got 
 
 `There are 5 MIDI input sources available.
