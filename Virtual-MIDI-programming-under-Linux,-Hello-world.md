@@ -19,9 +19,13 @@ Here is what I got
 
 `There are 5 MIDI input sources available.
 Input Port #1: Midi Through 14:0
+
 Input Port #2: Virtual Raw MIDI 1-0 20:0
+
 Input Port #3: Virtual Raw MIDI 1-1 21:0
+
 Input Port #4: Virtual Raw MIDI 1-2 22:0
+
 Input Port #5: Virtual Raw MIDI 1-3 23:0`
 
 `There are 5 MIDI output ports available.`
