@@ -34,6 +34,7 @@ There are 5 MIDI output ports available.
 ```
 
 So expect Virtual Midi on port 2
+
 Start eguitar example and listen to port 2
 
 ```root@minibian:~/stk/projects/eguitar# ./eguitar -or -im 2```
