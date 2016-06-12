@@ -68,11 +68,13 @@ int main(void) {
 ```
 
 Notice that path is /dev/midi1
+
 compile
-```root@minibian:~# gcc main.c```
+
+```root@minibian:~# gcc main.c -o hello```
 
 run program
 
-```root@minibian:~# ./a.out```
+```root@minibian:~# ./hello```
 
 Normally you will hear a sound
